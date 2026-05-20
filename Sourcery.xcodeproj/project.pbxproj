@@ -8,6 +8,7 @@
 
 /* Begin PBXFileReference section */
 		7D6E44912FBD0227002111E5 /* Sourcery.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sourcery.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D6E44A22FBD0A14002111E5 /* CLAUDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CLAUDE.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +33,7 @@
 		7D6E44882FBD0227002111E5 = {
 			isa = PBXGroup;
 			children = (
+				7D6E44A22FBD0A14002111E5 /* CLAUDE.md */,
 				7D6E44932FBD0227002111E5 /* Sourcery */,
 				7D6E44922FBD0227002111E5 /* Products */,
 			);
