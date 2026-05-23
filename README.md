@@ -10,7 +10,7 @@ Ask a question. Sourcery retrieves live web results, then uses the on-device lan
 
 Apple Intelligence put a capable language model on every recent iPhone, iPad, and Mac through the Foundation Models framework. That model is private and fast, but it has one hard limitation: it cannot reach the web. It only knows what it was trained on.
 
-That gap is the interesting part. Any iOS app that wants to answer questions about current information, prices, local recommendations, or anything time-sensitive needs a retrieval layer to feed the model fresh, real-world data. This is the retrieval-augmented generation (RAG) pattern, and it is exactly what powers products like Perplexity on the web.
+That gap is the interesting part. Any iOS app that wants to answer questions about current information, prices, local recommendations, or anything time-sensitive needs a retrieval layer to feed the model fresh, real-world data. This is the retrieval-augmented generation (RAG) pattern, and it is exactly what powers search-grounded AI products on the web.
 
 Sourcery is the smallest honest version of that pattern on iOS: SerpApi handles retrieval, Foundation Models handles synthesis, and the two are wired together in about 350 lines of Swift.
 
